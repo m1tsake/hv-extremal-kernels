@@ -1,0 +1,1 @@
+41 stored certificates passed exact checks; minima: {2: Fraction(1, 2), 3: Fraction(1, 3), 4: Fraction(1, 4), 5: Fraction(1, 5), 6: Fraction(1, 6), 7: Fraction(1, 7), 8: Fraction(3, 28), 9: Fraction(5, 49), 10: Fraction(1, 15), 11: Fraction(2, 27), 12: Fraction(5, 124)}

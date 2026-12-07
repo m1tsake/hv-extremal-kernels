@@ -1,0 +1,6 @@
+original 8-point R= 11/90 vertices= {Fraction(0, 1): 57, Fraction(3, 35): 35, Fraction(4, 35): 7, Fraction(1, 7): 21, Fraction(9, 35): 7, Fraction(1, 1): 1}
+weighted 8-point R= 3/25 vertices= {Fraction(0, 1): 92, Fraction(1, 5): 30, Fraction(2, 5): 4, Fraction(1, 1): 2}
+signed 8-point R= 3/28 vertices= {Fraction(0, 1): 70, Fraction(1, 7): 30, Fraction(2, 7): 26, Fraction(1, 1): 2}
+signed 9-point R= 5/49 vertices= {Fraction(0, 1): 93, Fraction(1, 14): 98, Fraction(3, 28): 56, Fraction(1, 4): 8, Fraction(1, 1): 1}
+Historical P_q and final Q_2: exact grouped checks q=0..22 passed.
+Compact-support window example: quadratic form 449/100.

@@ -1,0 +1,1 @@
+{'pair': 1585, 'parity': 225, 'certificate': 205, 'configurations': 339511}
